@@ -22,6 +22,10 @@ NS_ASSUME_NONNULL_BEGIN
  Used for requesting information about purchase events from StoreKit to use when
  logging AppEvents
  */
+
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Wdeprecated-declarations"
+
 NS_SWIFT_NAME(PaymentProductRequestor)
 @interface FBSDKPaymentProductRequestor : NSObject <SKProductsRequestDelegate>
 
@@ -42,3 +46,5 @@ NS_SWIFT_NAME(PaymentProductRequestor)
 @end
 
 NS_ASSUME_NONNULL_END
+
+#pragma clang diagnostic pop

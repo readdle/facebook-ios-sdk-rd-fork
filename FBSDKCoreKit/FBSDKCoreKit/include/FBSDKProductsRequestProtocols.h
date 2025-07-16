@@ -21,7 +21,10 @@ NS_ASSUME_NONNULL_BEGIN
 NS_SWIFT_NAME(_ProductsRequest)
 @protocol FBSDKProductsRequest
 
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Wdeprecated-declarations"
 @property (nullable, nonatomic, weak) id<SKProductsRequestDelegate> delegate;
+#pragma clang diagnostic pop
 
 - (void)cancel;
 - (void)start;

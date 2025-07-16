@@ -23,8 +23,11 @@ NS_SWIFT_NAME(_PaymentProductRequestorCreating)
 @protocol FBSDKPaymentProductRequestorCreating
 
 // UNCRUSTIFY_FORMAT_OFF
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Wdeprecated-declarations"
 - (nonnull FBSDKPaymentProductRequestor *)createRequestorWithTransaction:(SKPaymentTransaction *)transaction
 NS_SWIFT_NAME(createRequestor(transaction:));
+#pragma clang diagnostic pop
 // UNCRUSTIFY_FORMAT_ON
 
 @end
