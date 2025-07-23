@@ -135,8 +135,8 @@ extension Target {
     }
 
     static func remoteBinaryURLString(for targetName: String) -> String {
-         "https://github.com/readdle/facebook-ios-sdk-rd-fork/releases/download/17.4.0/FBSDKCoreKit-Dynamic_XCFramework.zip"
-//        "https://github.com/readdle/facebook-ios-sdk-rd-fork/releases/download/17.4.0/\(targetName)-Dynamic_XCFramework.zip"
+//         "https://github.com/readdle/facebook-ios-sdk-rd-fork/releases/download/17.4.0/FBSDKCoreKit-Dynamic_XCFramework.zip"
+        "https://github.com/readdle/facebook-ios-sdk-rd-fork/releases/download/17.4.0/\(targetName)-Dynamic_XCFramework.zip"
     }
 
     static let basics = target(
@@ -199,7 +199,7 @@ extension Target {
 
         static let core = binaryTarget(
             name: .Prefixed.core,
-            remoteChecksum: "f7ccb7a9697dabb77eb17464c230289282323f236302e66a0b39fd798dc87be7"
+            remoteChecksum: "4d46ae759ac96756b27bcaecce6d8a3a4cbf21b44a962ef6a98b911c9b792651"
         )
 
         static let login = binaryTarget(
