@@ -189,7 +189,7 @@ extension Target {
     enum Prefixed {
         static let basics = binaryTarget(
             name: .Prefixed.basics,
-            remoteChecksum: "f7ccb7a9697dabb77eb17464c230289282323f236302e66a0b39fd798dc87be7"
+            remoteChecksum: "1acb91f34e889975828cc06cffd081b39aec56eca5a485d8c25530e66afd4f6c"
         )
 
         static let aem = binaryTarget(
