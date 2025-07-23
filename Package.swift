@@ -135,7 +135,8 @@ extension Target {
     }
 
     static func remoteBinaryURLString(for targetName: String) -> String {
-        "https://github.com/readdle/facebook-ios-sdk-rd-fork/releases/download/17.4.0/\(targetName)-Dynamic_XCFramework.zip"
+         "https://github.com/readdle/facebook-ios-sdk-rd-fork/releases/download/17.4.0/FBSDKCoreKit-Dynamic_XCFramework.zip"
+//        "https://github.com/readdle/facebook-ios-sdk-rd-fork/releases/download/17.4.0/\(targetName)-Dynamic_XCFramework.zip"
     }
 
     static let basics = target(
